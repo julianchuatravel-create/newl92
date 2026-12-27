@@ -1,0 +1,7 @@
+{
+  "name": "l9-website",
+  "main": "worker.js",
+  "compatibility_date": "2025-11-01",
+  "assets": { "directory": "./", "binding": "ASSETS", "run_worker_first": true },
+  "d1_databases": [{ "binding": "DB", "database_name": "l9-website-db" }]
+}
